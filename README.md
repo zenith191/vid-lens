@@ -115,10 +115,10 @@ VidLens 面向桌面浏览器，把 B 站或 YouTube 视频整理成带章节、
 
 ## 社区与反馈
 
-VidLens 的发布与讨论在 [Linux.do](https://linux.do/)；欢迎分享体验、提问和交流建议。技术问题与可复现的缺陷也可以提交到 [GitHub Issues](https://github.com/junnhwan/vid-lens/issues)。
+VidLens 的发布与讨论在 [Linux.do](https://linux.do/)；欢迎分享体验、提问和交流建议。技术问题与可复现的缺陷也可以提交到 [GitHub Issues](https://github.com/zenith191/vid-lens/issues)。
 
 网站面向桌面浏览器，访客无需注册；文章和问答由当前匿名会话持有。主动分享单条记录后，获得链接的人可只读查看该条图文与处理过程，私人追问不随链接公开。详情见[隐私与保留](docs/site/privacy.md)。
 
 ## Star History
 
-[![VidLens Star History](https://api.star-history.com/chart?repos=junnhwan/vid-lens&type=date&legend=top-left)](https://www.star-history.com/?repos=junnhwan%2Fvid-lens&type=date&legend=top-left)
+[![VidLens Star History](https://api.star-history.com/chart?repos=zenith191/vid-lens&type=date&legend=top-left)](https://www.star-history.com/?repos=zenith191%2Fvid-lens&type=date&legend=top-left)

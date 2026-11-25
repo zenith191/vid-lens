@@ -31,4 +31,4 @@ npm run build
 
 ## 更多实现说明
 
-完整源码、部署说明和后端设计在 [GitHub 项目](https://github.com/junnhwan/vid-lens)。阅读指南介绍使用方式，仓库文档补充请求协议、证据校验与执行恢复设计。
+完整源码、部署说明和后端设计在 [GitHub 项目](https://github.com/zenith191/vid-lens)。阅读指南介绍使用方式，仓库文档补充请求协议、证据校验与执行恢复设计。

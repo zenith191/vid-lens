@@ -1,4 +1,4 @@
-const REPO = "junnhwan/vid-lens"
+const REPO = "zenith191/vid-lens"
 const CACHE = "vidlens-repo-card"
 
 export type RepoInfo = {

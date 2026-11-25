@@ -33,7 +33,7 @@ describe("GitHub repository updates", () => {
     expect(readRepoCache()).toEqual(oldInfo)
     expect(await loadRepo()).toEqual(latestInfo)
     expect(readRepoCache()).toEqual(latestInfo)
-    expect(fetchRepo).toHaveBeenCalledWith("https://api.github.com/repos/junnhwan/vid-lens", {
+    expect(fetchRepo).toHaveBeenCalledWith("https://api.github.com/repos/zenith191/vid-lens", {
       headers: { Accept: "application/vnd.github+json" },
       cache: "no-cache",
     })

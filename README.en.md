@@ -114,10 +114,10 @@ Requires Go 1.26+, Node.js 22+, PostgreSQL 17, Redis 7, and FFmpeg. The backend 
 
 ## Community and feedback
 
-VidLens announcements and discussions are on [Linux.do](https://linux.do/). Share your experience, ask questions, and discuss ideas there. Technical questions and reproducible bugs can also go to [GitHub Issues](https://github.com/junnhwan/vid-lens/issues).
+VidLens announcements and discussions are on [Linux.do](https://linux.do/). Share your experience, ask questions, and discuss ideas there. Technical questions and reproducible bugs can also go to [GitHub Issues](https://github.com/zenith191/vid-lens/issues).
 
 The site is designed for desktop browsers and does not require registration. Articles and Q&A belong to the current anonymous session. Explicitly sharing a single record grants read-only access to its article and processing history; private Q&A is excluded. See [privacy and retention](docs/site/privacy.md).
 
 ## Star History
 
-[![VidLens Star History](https://api.star-history.com/chart?repos=junnhwan/vid-lens&type=date&legend=top-left)](https://www.star-history.com/?repos=junnhwan%2Fvid-lens&type=date&legend=top-left)
+[![VidLens Star History](https://api.star-history.com/chart?repos=zenith191/vid-lens&type=date&legend=top-left)](https://www.star-history.com/?repos=zenith191%2Fvid-lens&type=date&legend=top-left)

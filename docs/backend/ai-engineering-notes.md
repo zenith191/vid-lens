@@ -6,7 +6,7 @@
 
 早期实现将独立来源核验作为发布前置条件；后续围绕审核分批、证据范围与修订收敛做了多轮改进。当前新文章先经过结构、来源和资源检查，再交付阅读，独立审核作为后续建议；审核失败不会被说成审核通过。选择交付优先意味着必须接受：结构检查不能证明文章语义正确，审核也不能保证发现所有问题。
 
-相关演进：[`8878eb2`](https://github.com/junnhwan/vid-lens/commit/8878eb23b9817e9f23e8370cacc8cf6abe982eeb) · [`3eebdae`](https://github.com/junnhwan/vid-lens/commit/3eebdaea1186324145e614beb7ef85af802f4051) · [`ae1ce40`](https://github.com/junnhwan/vid-lens/commit/ae1ce40bb39f4d431a05daf7852dca806475eaaa)。
+相关演进：[`9d9a12f`](https://github.com/zenith191/vid-lens/commit/9d9a12fa8376fb5ff52c51e57168dcbb10fc98f3) · [`847609a`](https://github.com/zenith191/vid-lens/commit/847609af9b00f1e7c12bcd8c8d6ead5535af3bda) · [`060cb80`](https://github.com/zenith191/vid-lens/commit/060cb80ce4f8b03f46da1ff2ef5d632f2c5f55dd)。
 
 ## 长文输出损坏与恢复
 
@@ -18,7 +18,7 @@
 
 作者在保存正文时提出具体的画面需求，程序有界取帧并将实际像素交付给后续写作；正文所需调用和时间优先预留。合理的宽时间范围可以在本地收窄，失败或预算不足时省略可选图；所用画面仍须保持真实来源与时间。图片送达只证明有视觉输入，不证明图注理解正确。
 
-相关演进：[`a60f6fb`](https://github.com/junnhwan/vid-lens/commit/a60f6fbdc1dcdd292a5be694c39ac273bfb0c7c9) · [视觉实现](../../internal/investigator/article_delivery_visual.go)。
+相关演进：[`6a8934e`](https://github.com/zenith191/vid-lens/commit/6a8934ea1367ed82d18e721c33741388d5f85f0a) · [视觉实现](../../internal/investigator/article_delivery_visual.go)。
 
 ## 画面线索与局部补看
 

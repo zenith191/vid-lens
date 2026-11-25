@@ -20,7 +20,7 @@ export function StarLink() {
     <span className="repo-peek">
       <a
         className="star-link"
-        href="https://github.com/junnhwan/vid-lens"
+        href="https://github.com/zenith191/vid-lens"
         target="_blank"
         rel="noopener noreferrer"
         aria-label={count ? `在 GitHub 为 VidLens 加星，目前 ${count} 颗` : "在 GitHub 为 VidLens 加星"}
@@ -37,7 +37,7 @@ export function StarLink() {
       </a>
       <span className="repo-card" aria-hidden="true">
         <span className="repo-kicker">GitHub</span>
-        <strong>junnhwan/vid-lens</strong>
+        <strong>zenith191/vid-lens</strong>
         <span className="repo-desc">
           {info ? info.description || "这个仓库还没有简介。" : failed ? "仓库动态暂时读不到。" : "正在读取仓库…"}
         </span>
